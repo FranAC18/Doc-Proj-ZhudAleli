@@ -1,13 +1,19 @@
 ---
 titulo: Índice de documentación final de Zhud Alelí
-version: "5.16"
-fecha: 2026-11-06
+version: "5.17"
+fecha: 2026-12-10
 autor: Tesista
 estado: preparado-para-revision-academica
 publicacion: parcialmente-publicada
 ---
 
 # Documentación final de Zhud Alelí
+
+## Estado de implementación — corte 2026-12-10
+
+El código vigente de App-zhudaleli está integrado en `main`, commit [`2ee75af`](https://github.com/FranAC18/App-zhudaleli/commit/2ee75af59249b2cefc11a68063c701014e1e9ec1). El nuevo [informe de avance de la aplicación](seguimiento/estado_aplicacion_2026-12-10.md) resume las funciones y correcciones integradas hasta los PR #237, las validaciones registradas y los pendientes del vault. Este corte informa implementación y estado operativo; no sustituye requisitos, historias ni backlog, no cierra un sprint y no implica aprobación académica ni validación organizacional.
+
+El informe conserva explícitos los pendientes de sincronización documental, entre ellos el registro de RF-ASI-008 en el catálogo. RF-COS-001 consta como confirmado por el tesista en la fuente interna, con revisión académica y validación organizacional pendientes.
 
 ## Estado de Sprint 2 y despliegue — 2026-11-06
 
@@ -231,4 +237,7 @@ Cada publicación requiere revisión y confirmación del tesista.
 | 5.12 | 2026-10-30 | Aplica integridad de accounts y corrige ER/base v2.2 por módulo; 44 pruebas, migración y commit/push de código; sincroniza evidencia parcial conservando aprobaciones y pendientes. |
 | 5.13 | 2026-10-31 | Registra el avance parcial de membresías y actividades, 19 tablas/22 migraciones y 68 pruebas; sincroniza requisitos, historias, pila y backlog sin cerrar tareas ni publicar esta edición. |
 | 5.14 | 2026-11-01 | Publica el paquete de ferias aprobado por el tesista para revisión docente. La validación organizacional sigue pendiente; CAT-REQ-001 se conserva como línea base y S5 no recibe un compromiso nuevo. |
+| 5.15 | 2026-11-04 | Se incorporan requisitos generales v3.0, historias de usuario v3.5, historias técnicas v2.6, pila v2.7 y backlog v2.3; las propuestas y pendientes conservan su estado. |
+| 5.16 | 2026-11-06 | Se actualiza el corte de Sprint 2 y la integración de acceso/SMTP en main; despliegue y verificación final siguen pendientes. |
+| 5.17 | 2026-12-10 | Se incorpora el estado de implementación cotejado con el vault y App-zhudaleli main (2ee75af); se preservan pendientes y límites de aprobación. |
 
