@@ -1,13 +1,21 @@
 ---
 titulo: Índice de documentación final de Zhud Alelí
-version: "5.14"
-fecha: 2026-11-01
+version: "5.16"
+fecha: 2026-11-06
 autor: Tesista
 estado: preparado-para-revision-academica
 publicacion: parcialmente-publicada
 ---
 
 # Documentación final de Zhud Alelí
+
+## Estado de Sprint 2 y despliegue — 2026-11-06
+
+El tesista confirma que la versión local funciona y que el envío SMTP de Gmail está operativo. El código de acceso, recuperación de cuenta y seguridad está integrado en `main` de App-zhudaleli, commit [`4a5c47a`](https://github.com/FranAC18/App-zhudaleli/commit/4a5c47a9edbcddef6f87ccb08759fe3b7516dc1d), mediante el [PR #9](https://github.com/FranAC18/App-zhudaleli/pull/9). El seguimiento académico actualizado es el [sprint backlog v2.4](sprints/sprint_backlog_v2.4_2026-11-06.md); el corte v2.3 del 2026-11-04 se conserva como antecedente histórico.
+
+El gestor registra completadas las nueve tareas que permanecen en S2. El sprint sigue abierto hasta desplegar y registrar la verificación del entorno final. Por decisión del tesista, WhatsApp y `HU-ACC-012` se difieren al backlog: no se declara proveedor ni envío real por ese canal. Esta edición está preparada para revisión académica; no se ha publicado al repositorio documental del docente ni se afirma aprobación académica.
+
+El siguiente paso es desplegar `main` y comprobar PostgreSQL, variables SMTP y almacenamiento privado, dominio HTTPS, hosts y orígenes CSRF, y el recorrido de acceso, OTP, recuperación y passkeys en dispositivos compatibles.
 
 ## Implementación parcial de membresías y planificación — 2026-10-31
 
@@ -223,3 +231,4 @@ Cada publicación requiere revisión y confirmación del tesista.
 | 5.12 | 2026-10-30 | Aplica integridad de accounts y corrige ER/base v2.2 por módulo; 44 pruebas, migración y commit/push de código; sincroniza evidencia parcial conservando aprobaciones y pendientes. |
 | 5.13 | 2026-10-31 | Registra el avance parcial de membresías y actividades, 19 tablas/22 migraciones y 68 pruebas; sincroniza requisitos, historias, pila y backlog sin cerrar tareas ni publicar esta edición. |
 | 5.14 | 2026-11-01 | Publica el paquete de ferias aprobado por el tesista para revisión docente. La validación organizacional sigue pendiente; CAT-REQ-001 se conserva como línea base y S5 no recibe un compromiso nuevo. |
+
